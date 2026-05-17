@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leonardo Soares | Portfólio</title>
+  <link rel="icon" type="image/x-icon" href="fotos/favicon.ico" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0f172a, #111827, #1e293b);
+      color: #f8fafc;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    header {
+      padding: 40px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #38bdf8;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #e2e8f0;
+      margin-left: 25px;
+      transition: 0.3s;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 60px;
+      min-height: 80vh;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      flex: 1;
+    }
+
+    .hero-text span {
+      color: #38bdf8;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    .hero-text h1 {
+      font-size: 4rem;
+      line-height: 1.1;
+      margin: 15px 0;
+    }
+
+    .hero-text p {
+      color: #cbd5e1;
+      font-size: 1.1rem;
+      line-height: 1.8;
+      margin-bottom: 35px;
+      max-width: 650px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      text-decoration: none;
+      padding: 15px 28px;
+      border-radius: 14px;
+      font-weight: 600;
+      transition: 0.3s ease;
+      display: inline-block;
+    }
+
+    .btn-primary {
+      background: #38bdf8;
+      color: #0f172a;
+      box-shadow: 0 10px 30px rgba(56, 189, 248, 0.3);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-5px);
+      background: #0ea5e9;
+    }
+
+    .btn-secondary {
+      border: 1px solid #38bdf8;
+      color: #38bdf8;
+    }
+
+    .btn-secondary:hover {
+      background: #38bdf8;
+      color: #0f172a;
+      transform: translateY(-5px);
+    }
+
+    .hero-image {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      position: relative;
+    }
+
+    .hero-image img {
+      width: 360px;
+      border-radius: 30px;
+      object-fit: cover;
+      border: 4px solid rgba(255,255,255,0.1);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+      transition: 0.4s ease;
+    }
+
+    .hero-image img:hover {
+      transform: scale(1.03);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      margin: 80px 0;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      padding: 30px;
+      border-radius: 24px;
+      backdrop-filter: blur(12px);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: #38bdf8;
+    }
+
+    .card h3 {
+      margin-bottom: 15px;
+      color: #38bdf8;
+    }
+
+    .card p {
+      color: #cbd5e1;
+      line-height: 1.7;
+    }
+
+    .code-section {
+      margin: 100px 0;
+    }
+
+    .code-section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .code-section p {
+      color: #cbd5e1;
+      margin-bottom: 25px;
+      line-height: 1.8;
+    }
+
+    pre {
+      background: #020617;
+      padding: 30px;
+      border-radius: 20px;
+      overflow-x: auto;
+      border: 1px solid rgba(255,255,255,0.08);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    }
+
+    code {
+      color: #38bdf8;
+      font-size: 15px;
+    }
+
+    footer {
+      padding: 40px 0;
+      text-align: center;
+      color: #94a3b8;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      margin-top: 80px;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+      }
+
+      .hero-text h1 {
+        font-size: 2.8rem;
+      }
+
+      .buttons {
+        justify-content: center;
+      }
+
+      header {
+        flex-direction: column;
+        gap: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <header>
+      <div class="logo">Leonardo.dev</div>
+
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#skills">Skills</a>
+        <a href="#codigo">Código</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="sobre">
+
+      <div class="hero-text">
+        <span>DESENVOLVEDOR EM EVOLUÇÃO</span>
+
+        <h1>
+          Leonardo<br>
+          Soares
+        </h1>
+
+        <p>
+          Técnico em telecomunicações e apaixonado por tecnologia, programação e desenvolvimento de projetos.
+          Atualmente estudando HTML, CSS e construção de sites modernos enquanto evoluo constantemente para me tornar um profissional completo na área de TI.
+        </p>
+
+        <div class="buttons">
+          <a class="btn btn-primary" href="https://wa.me/5561992379813" target="_blank">
+            Chamar no WhatsApp
+          </a>
+
+          <a class="btn btn-secondary" href="mailto:leonardosoarescarvalho25@gmail.com">
+            Enviar E-mail
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="fotos/1743807246032.jpg" alt="Leonardo Soares" />
+      </div>
+
+    </section>
+
+    <section class="cards" id="skills">
+
+      <div class="card">
+        <h3>💻 Desenvolvimento</h3>
+        <p>
+          Aprendendo desenvolvimento web na prática através da criação de projetos próprios e estudos constantes.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>🌐 Telecom</h3>
+        <p>
+          Experiência com cabeamento estruturado, fibra óptica, redes e infraestrutura técnica.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>🚀 Evolução Constante</h3>
+        <p>
+          Sempre buscando melhorar habilidades técnicas, lógica, design e conhecimento geral em tecnologia.
+        </p>
+      </div>
+
+    </section>
+
+    <section class="code-section" id="codigo">
+
+      <h2>Exemplo de código</h2>
+
+      <p>
+        Um dos exemplos que utilizei no desenvolvimento do site foi a integração direta com WhatsApp para facilitar o contato profissional.
+      </p>
+
+      <pre>
+<code>
+&lt;a href="https://wa.me/5561992379813"
+target="_blank"&gt;
+  Chamar no WhatsApp
+&lt;/a&gt;
+</code>
+      </pre>
+
+    </section>
+
+    <footer id="contato">
+      <p>
+        Leonardo Soares de Carvalho • 2026 • Desenvolvido por mim 😎
+      </p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
